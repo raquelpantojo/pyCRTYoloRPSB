@@ -51,7 +51,12 @@ Install the required dependencies:
 python -m pip install -r requirements.txt
 ```
 
-# 5. Project Files
+# 5. Test environment Setup
+After installing all dependencies and cloning the repositorieis, run the environment test script to verfy that everytihing is properly set up:
+
+```` testEnvironment.py````
+
+# 6. Project Files
 
 This project consists of the following four main Python files:
 
@@ -89,7 +94,7 @@ Once you run `mainProcess.py`, it will automatically:
 - Filter and validate ROIs to ensure the quality of the results.
 - Save the processed video and results in the appropriate directories.
 
-# 6. Processing the Video
+# 7. Processing the Video
 
 To start processing a video, follow these steps:
 
@@ -109,7 +114,7 @@ and wish to add it to the trusted list of repositories (y/N)?
 
 Write y and press ENTER.
 
-# 7. Save Videos
+# 8. Save Videos
 
 After processing, the YOLOv5 detection results will be saved in the
 VideosYoloDetect directory.
@@ -118,7 +123,4 @@ VideosYoloDetect directory.
 
 >> Output Video Path: VideosYoloDetect/{videoName}_Yolo.mp4
 
-# 8. Test environment Setup
-After installing all dependencies and cloning the repositorieis, run the environment test script to verfy that everytihing is properly set up:
 
-```` testEnvironment.py````
