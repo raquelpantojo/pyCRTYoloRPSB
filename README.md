@@ -3,7 +3,8 @@
 This project uses the YOLOv5 model to detect finger in videos and calculates the capillary refill time (pCRT) 
 using the pyCRT library. Below are the steps to install dependencies and run the project.
 
-# 1. Install Packges 
+# 1. Install Packges
+
 Install Git
 
 Use the default installation options.
@@ -12,6 +13,7 @@ https://git-scm.com/downloads
 ```
 
 Install Python 3.10
+
 Download and install Python 3.10 from:
 ```
 https://www.python.org/downloads/release/python-3100/
